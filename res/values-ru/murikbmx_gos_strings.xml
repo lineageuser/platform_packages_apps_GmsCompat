@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Russian translations of strings that have none upstream -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="activity_name">Google Play в песочнице</string>
+    <string name="reroute_location_requests_to_os_apis">Перенаправлять запросы местоположения в ОС</string>
+    <string name="open_app_info">О приложении</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="persistent_fg_service_notif">Google Play работает в песочнице</string>
+    <string name="usage_guide">Руководство</string>
+    <string name="play_services">Сервисы Google Play</string>
+    <string name="play_services_special_permissions">Специальные разрешения сервисов Google Play</string>
+    <string name="play_services_special_permissions_summary">Аутентификация ICC, активация RCS</string>
+    <string name="google_settings">Настройки Google</string>
+    <string name="component_system_settings">О приложении «%s»</string>
+    <string name="gms_network_location_opt_in">Точность местоположения Google</string>
+    <string name="no_gms_network_location">"Сервис геолокации Google отключен. Чтобы узнать больше, нажмите «%1$s».
+Если вы решите оставить его отключенным, рекомендуем включить параметр «%2$s», чтобы повысить совместимость с приложениями."</string>
+    <string name="revoke_location_permission">Отозвать у сервисов Google Play доступ к местоположению.</string>
+    <string name="play_services_settings">О приложении «Сервисы Google Play»</string>
+    <string name="play_store_settings">О приложении «Play Маркет»</string>
+    <string name="potential_issues">Возможные проблемы</string>
+    <string name="geolocation">Геолокация</string>
+    <string name="location_access_is_off_for_all_apps">Доступ к местоположению отключен для всех приложений.</string>
+    <string name="location_settings">Настройки геолокации</string>
+    <string name="location_redirection_extra_permissions">Запросы местоположения перенаправляются в ОС, но у сервисов Google Play все еще есть доступ к местоположению.</string>
+    <string name="play_services_no_location_permission">Для доступа сервисов Google Play к местоположению нужно выбрать вариант «%s» и включить параметр «Точное местоположение».</string>
+    <string name="play_services_no_wifi_control_appop">"Сервисам Google Play нужно разрешение «Управление Wi-Fi», чтобы искать сети Wi-Fi. Они используются для определения местоположения.
+Это разрешение можно предоставить в разделе «Настройки ⮕ Приложения ⮕ Специальный доступ ⮕ Управление Wi-Fi»."</string>
+    <string name="play_services_no_ble_location">Для определения местоположения с помощью поиска устройств Bluetooth требуется разрешение «Устройства поблизости».</string>
+    <string name="always_on_scanning_settings">Настройки постоянного поиска</string>
+    <string name="always_on_wifi_scanning_disabled">Постоянный поиск сетей Wi-Fi отключен.</string>
+    <string name="always_on_bluetooth_scanning_disabled">Постоянный поиск устройств Bluetooth отключен.</string>
+    <string name="push_notifications">Push-уведомления</string>
+    <string name="play_services_no_battery_exemption">"Когда устройство не используется, push-уведомления приходят с задержкой, чтобы экономить заряд батареи.
+Чтобы получать их быстрее, в сведениях о приложении «Сервисы Google Play» выберите для параметра «Расход заряда батареи» значение «Без ограничений»."</string>
+    <string name="pending_play_store_update_notif_title">Play Маркету нужно обновить приложение «%1$s»</string>
+    <string name="pending_play_store_update_notif_text">Рекомендуем разрешить это. Нажмите, чтобы продолжить.</string>
+    <string name="play_store_pending_user_action_notif">Требуется действие в Play Маркете</string>
+    <string name="missing_permission">Нет разрешения</string>
+    <string name="missing_optional_permission">Нет необязательного разрешения</string>
+    <string name="missing_app">Приложение отсутствует</string>
+    <string name="play_store_missing_obb_permission_notif">Чтобы установить это приложение, Play Маркету нужен доступ к папке Android/obb</string>
+    <string name="missing_permission_nearby_exposurenotifications">Чтобы включить уведомления о возможном контакте, сервисам Google Play нужно разрешение «Устройства поблизости»</string>
+    <string name="missing_permission_nearby_NearbyShare">Чтобы включить функцию Nearby Share, сервисам Google Play нужно разрешение «Устройства поблизости»</string>
+    <string name="notif_ch_missing_play_games_app">Отсутствует приложение «Play Игры»</string>
+    <string name="missing_play_games_app">Приложению «%1$s» требуется «Play Игры»</string>
+    <string name="install">Установить</string>
+    <string name="notif_channel_bg_activity_start">Запрос на показ экрана</string>
+    <string name="notif_bg_activity_start">Приложению «%s» нужно показать экран. Нажмите, чтобы разрешить</string>
+    <string name="notif_gmscore_missing_nearby_devices_perm_generic">Сервисам Google Play нужно разрешение «Устройства поблизости»</string>
+    <string name="notif_missing_nofications_perm">Приложение «%1$s» пыталось показать уведомление</string>
+    <string name="notif_ch_app_crash">Сбой приложения</string>
+    <string name="notif_gms_crash_title">Произошел сбой: %1$s</string>
+    <string name="notif_gms_crash_text">Нажмите, чтобы узнать подробности</string>
+    <string name="notif_gms_crash_report">Сообщить разработчикам</string>
+    <string name="notif_gmscore_power_exemption">Push-уведомления будут приходить с задержкой, поскольку сервисам Google Play не разрешено постоянно работать в фоновом режиме. Нажмите, чтобы исправить.</string>
+    <string name="notif_gmscore_background_data_exemption">Push-уведомления будут приходить с задержкой, поскольку сервисам Google Play не разрешено использовать мобильный интернет в фоновом режиме. Нажмите, чтобы открыть настройки сервисов Google Play, где есть параметры мобильного интернета.</string>
+    <string name="dont_show_again">Больше не показывать</string>
+    <string name="missing_speech_services">Этому приложению нужен компонент «Синтез и распознавание речи»</string>
+    <string name="notif_contacts_sync_prompt">Чтобы синхронизировать контакты из аккаунта Google, сервисам Google Play нужен доступ к контактам. Нажмите, чтобы открыть настройки.</string>
+    <string name="notif_screen_capture_is_running">Выполняется захват экрана</string>
+    <string name="notif_GmsCore_missing_nearby_devices_perm_generic">Для работы приложения «%1$s» сервисам Google Play нужно разрешение «Устройства поблизости»</string>
+    <string name="notif_android_auto_needs_baseline_perms_title">Требуется настроить Android Auto</string>
+    <string name="notif_android_auto_needs_baseline_perms_text">Откройте «Настройки ➔ Приложения ➔ Google Play в песочнице ➔ Android Auto»</string>
+    <string name="notif_android_auto_car_connection_lost">Соединение Android Auto с автомобилем неожиданно прервалось</string>
+    <string name="notif_ch_manage_play_integrity_api">Использование Play Integrity API</string>
+    <string name="notif_app_used_play_integrity_api_title">Использование Play Integrity API</string>
+    <string name="notif_app_used_play_integrity_api">Приложение «%1$s» использовало Play Integrity API</string>
+    <string name="notif_app_play_integrity_api_blocked">Приложению «%1$s» заблокирован доступ к Play Integrity API</string>
+    <string name="notif_app_used_play_integrity_api_action_more_info">Подробнее</string>
+    <string name="sign_in_with_google_notif_ch">Вход с аккаунтом Google</string>
+    <string name="sign_in_with_google_notif_title">Включите сервис учетных данных Google</string>
+    <string name="sign_in_with_google_notif_text">Для входа с аккаунтом Google нужно включить сервис учетных данных Google. Нажмите, чтобы открыть настройки.</string>
+    <string name="toast_app_location_access_is_globally_off">Доступ к местоположению отключен для всех приложений</string>
+    <string name="grant_dialog_button_allow">Разрешить</string>
+    <string name="aauto_settings">Настройки Android Auto</string>
+    <string name="aauto_settings_summary_disabled">Android Auto отключено</string>
+    <string name="permissions_category">Разрешения</string>
+    <string name="aauto_wired_perms_title">Предоставить разрешения для проводного подключения Android Auto</string>
+    <string name="aauto_wired_perms_confirm">"Эти разрешения позволяют Android Auto:
+
+• подключаться к автомобилю по USB;
+• отправлять и получать данные экрана автомобиля;
+• запускать на экране автомобиля приложения с поддержкой Android Auto;
+• сбрасывать порт USB и заново подключать подключенные USB-устройства."</string>
+    <string name="audio_routing_perm_title">Разрешить перенаправлять звук с устройства на автомобиль</string>
+    <string name="audio_routing_perm_confirm">Это разрешение позволит Android Auto перенаправлять воспроизведение и запись звука с устройства на автомобиль. Запись звука будет возможна, только если предоставлен доступ к микрофону.</string>
+    <string name="aauto_wireless_perms_title">Предоставить разрешения для беспроводного подключения Android Auto</string>
+    <string name="aauto_wireless_perms_confirm">"Эти разрешения позволяют Android Auto:
+
+• подключаться к устройствам Bluetooth, Wi-Fi и USB и взаимодействовать с ними;
+• сбрасывать порт USB и заново подключать подключенные USB-устройства;
+• включать и отключать Wi-Fi и Bluetooth;
+• просматривать список сетей Wi-Fi;
+• подключаться к сетям Wi-Fi без подтверждения;
+• узнавать серийный номер устройства, MAC-адреса Bluetooth и Wi-Fi;
+• отправлять и получать данные экрана автомобиля;
+• запускать на экране автомобиля приложения с поддержкой Android Auto.
+
+Также будет предоставлен доступ к сети: он нужен для связи с автомобилем по Wi-Fi."</string>
+    <string name="aauto_phone_perm_title">Предоставить разрешения для телефонных звонков</string>
+    <string name="aauto_phone_perm_confirm">"Эти разрешения позволяют Android Auto:
+
+• совершать звонки и отвечать на них;
+• управлять текущими звонками;
+• включать и отключать Bluetooth;
+• подключаться к системе громкой связи автомобиля по Bluetooth, в том числе создавать пару."</string>
+    <string name="aauto_app_info_title">О приложении «Android Auto»</string>
+    <string name="aauto_app_info_summary">На экране сведений о приложении есть настройки стандартных разрешений</string>
+    <string name="notif_listener_settings_title">Настройки доступа к уведомлениям</string>
+    <string name="notif_listener_settings_summary">Выберите, к каким уведомлениям есть доступ у Android Auto</string>
+    <string name="potential_issues_category">Возможные проблемы</string>
+    <string name="aauto_issue_voice_commands">Голосовые команды</string>
+    <string name="aauto_issue_voice_commands_header">Для работы голосовых команд необходимо следующее:</string>
+    <string name="aauto_issue_aauto_no_microphone_perm">Android Auto нужен доступ к микрофону</string>
+    <string name="aauto_issue_gsa_not_installed">Приложение Google должно быть установлено из Play Маркета</string>
+    <string name="aauto_issue_gsa_disabled">Приложение Google должно быть включено</string>
+    <string name="aauto_issue_gsa_no_network_perm">Приложению Google нужен доступ к сети</string>
+    <string name="aauto_issue_gsa_no_microphone_perm">Приложению Google нужен доступ к микрофону</string>
+    <string name="optional_deps_category">Необязательные компоненты</string>
+    <string name="app_dep_missing_summary">Не установлено. Нажмите, чтобы открыть Play Маркет</string>
+    <string name="app_dep_missing_summary_no_play_store">Не установлено</string>
+    <string name="app_dep_installed">Установлено. Нажмите, чтобы открыть сведения о приложении</string>
+    <string name="app_dep_disabled">Отключено. Нажмите, чтобы открыть сведения о приложении</string>
+    <string name="google_maps_app">Google Карты</string>
+    <string name="speech_services_app">Синтез и распознавание речи</string>
+    <string name="google_search_app">Приложение Google</string>
+    <string name="play_store">Play Маркет</string>
+    <string name="google_messages_app">Google Сообщения</string>
+    <string name="gmscore_settings">Разрешения сервисов Google Play</string>
+    <string name="gmscore_app_info_title">О приложении «Сервисы Google Play»</string>
+    <string name="gmscore_app_info_summary">На экране сведений о приложении есть настройки стандартных разрешений</string>
+    <string name="rcs_activation_category">Активация RCS</string>
+    <string name="gmscore_icc_auth_perms_title">Разрешить аутентификацию ICC с использованием идентификаторов устройства</string>
+    <string name="gmscore_icc_auth_perms_confirm">"Это разрешение позволяет сервисам Google Play:
+
+• использовать SIM-карту (аутентификация на основе ICC) и идентификаторы устройства для аутентификации у оператора мобильной связи.
+
+Некоторым операторам требуется проверка прав (GSMA TS.43 с аутентификацией EAP-AKA), чтобы подтвердить номер телефона и активировать RCS в Google Сообщениях. Это разрешение позволяет сервисам Google Play использовать SIM-карту для ответа на запрос EAP-AKA от сервера проверки прав оператора."</string>
+    <string name="rcs_potential_issues">Возможные проблемы с активацией RCS</string>
+    <string name="rcs_issue_header">Минимальные требования для активации RCS:</string>
+    <string name="rcs_issue_gmscore_no_phone_perm">Сервисам Google Play нужно разрешение «Телефон»</string>
+    <string name="rcs_issue_gmscore_no_internet_perm">Сервисам Google Play нужно разрешение «Сеть»</string>
+    <string name="rcs_issue_bugle_not_installed">Приложение «Google Сообщения» должно быть установлено из Play Маркета</string>
+    <string name="rcs_issue_bugle_disabled">Приложение «Google Сообщения» должно быть включено</string>
+    <string name="rcs_issue_bugle_not_from_play_store">Приложение «Google Сообщения» установлено не из Play Маркета. RCS может работать, но при такой установке возможны сбои.</string>
+    <string name="rcs_issue_bugle_not_sms_app">Приложение «Google Сообщения» должно быть выбрано как приложение для SMS по умолчанию</string>
+    <string name="rcs_issue_bugle_no_internet_perm">Приложению «Google Сообщения» нужно разрешение «Сеть»</string>
+    <string name="rcs_issue_not_owner_user">Сейчас RCS в Google Сообщениях работает только у владельца устройства</string>
+    <string name="rcs_issue_gmscore_no_icc_auth_perm">Сервисам Google Play может потребоваться разрешение на аутентификацию ICC с использованием идентификаторов устройства</string>
+    <string name="notif_rcs_needs_baseline_perms_title">Для RCS могут потребоваться разрешения</string>
+    <string name="notif_rcs_not_owner_user_title">RCS может не работать</string>
+    <string name="notif_rcs_not_owner_user_text">Известно, что сейчас RCS работает только у владельца устройства.</string>
+    <string name="notif_rcs_needs_baseline_perms_text">Некоторым приложениям не хватает разрешений для RCS, поэтому активация может не завершиться. Нажмите, чтобы узнать больше в специальных разрешениях сервисов Google Play.</string>
+    <string name="notif_rcs_needs_baseline_perms_text_icc">Для настройки RCS вашему оператору может требоваться аутентификация ICC. Нажмите, чтобы узнать больше в специальных разрешениях сервисов Google Play.</string>
+    <string name="notif_rcs_needs_baseline_perms_text_icc_and_other_perms">Для настройки RCS вашему оператору может требоваться аутентификация ICC. Также нужны другие разрешения. Нажмите, чтобы узнать больше в специальных разрешениях сервисов Google Play.</string>
+</resources>
